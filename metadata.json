@@ -1,0 +1,6 @@
+{
+  "name": "DeepResearch",
+  "description": "Research. Discover. Organize. Understand. A local-first research intelligence platform for discovering sources, mapping knowledge graphs, organizing notes, and authoring structured reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
